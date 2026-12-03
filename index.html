@@ -1,106 +1,63 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#003d2b">
-  <title>Halal Hub | Hafiz Shoaib Trader</title>
-  <meta name="description" content="Free stock market and forex education. Learn with a focus on risk awareness and Shariah-conscious principles.">
-  <style>
-    :root{--green:#003b2a;--green2:#002f23;--gold:#d8b443;--cream:#f5f0dc;--muted:#a8c0b4;--blue:#229ed9}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;color:var(--cream);font-family:Georgia,"Times New Roman",serif;background:
-      radial-gradient(circle at 15% 20%,rgba(218,180,67,.08) 0 1px,transparent 2px) 0 0/27px 27px,
-      radial-gradient(ellipse at 50% 30%,#064a35 0,var(--green) 48%,var(--green2) 100%);text-align:center}
-    .wrap{width:min(100% - 34px,720px);margin:auto}
-    .hero{padding:42px 0 76px}
-    .bismillah{color:var(--gold);font-size:clamp(25px,5vw,36px);margin:0 0 26px;direction:rtl}
-    .rule{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 34px}
-    .alham{font-size:clamp(27px,6vw,42px);color:var(--gold);margin:0 0 48px}
-    .portrait-ring{width:198px;height:198px;padding:9px;border:5px solid var(--gold);border-radius:50%;margin:0 auto 25px;box-shadow:0 0 0 5px rgba(216,180,67,.22),0 0 35px rgba(216,180,67,.15)}
-    .portrait-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #f1d16a}
-    h1{font-size:clamp(42px,9vw,58px);font-weight:400;margin:0 0 12px}
-    .name{font:600 20px Arial,sans-serif;color:var(--gold);margin:0 0 48px}
-    .promise{font-size:clamp(27px,6vw,39px);line-height:1.5;margin:0 auto 25px;max-width:600px}
-    .pills{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 27px}
-    .pill{font:600 16px Arial,sans-serif;border:1px solid rgba(216,180,67,.28);border-radius:28px;padding:12px 18px;color:#f5f0dc}
-    .sub{font:17px Arial,sans-serif;color:var(--muted);margin:0 auto 40px;line-height:1.6}
-    .join{display:flex;align-items:center;justify-content:center;gap:13px;background:var(--blue);color:white;text-decoration:none;border-radius:60px;padding:23px 18px;font:700 22px Arial,sans-serif;box-shadow:0 10px 28px rgba(34,158,217,.22);border:1px solid rgba(255,255,255,.3);transition:transform .15s}
-    .join:active{transform:scale(.98)}
-    .join svg{width:27px;height:27px;fill:currentColor}
-    section{padding:58px 0;border-top:1px solid rgba(216,180,67,.12)}
-    .arabic{color:var(--gold);font-size:28px;margin:0 0 18px;direction:rtl}
-    h2{font-size:clamp(32px,7vw,45px);font-weight:400;margin:0 0 12px}
-    .section-sub{font:17px Arial,sans-serif;color:var(--muted);line-height:1.7;margin:0 auto 30px}
-    .cards{display:grid;grid-template-columns:1fr;gap:18px;text-align:left}
-    .card{padding:28px 25px;border:1px solid rgba(216,180,67,.2);border-radius:18px;background:rgba(0,45,32,.5)}
-    .stars{color:var(--gold);font:25px Arial,sans-serif;letter-spacing:3px;margin-bottom:18px}
-    .card h3{font-size:25px;font-weight:400;margin:0 0 12px}
-    .card p{font:16px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
-    .note{font:14px/1.7 Arial,sans-serif;color:#a8c0b4;margin:26px auto 0;max-width:600px}
-    footer{padding:45px 0 30px;border-top:1px solid rgba(216,180,67,.12)}
-    .thanks{font-size:27px;color:var(--gold);margin:0 0 20px;direction:rtl}
-    .risk{font:15px/1.7 Arial,sans-serif;color:var(--muted);margin:0 auto 22px}
-    footer a{color:var(--gold);font:16px Arial,sans-serif}
-    .copyright{font:14px Arial,sans-serif;color:#91aa9e;margin:28px 0 0}
-    @media(min-width:620px){.cards{grid-template-columns:repeat(3,1fr)}.card{padding:24px 20px}.hero{padding-top:55px}}
-  </style>
-</head>
-<body>
-  <main>
-    <header class="hero wrap">
-      <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-      <div class="rule"></div>
-      <p class="alham">ALHAMDULILLAH 💚</p>
-      <div class="portrait-ring"><img src="profile.jpg" alt="Hafiz Shoaib"></div>
-      <h1>Halal Hub</h1>
-      <p class="name">Hafiz Shoaib Trader</p>
-      <p class="promise">📈 Shariah-Conscious Market Education</p>
-      <div class="pills"><span class="pill">🚫 Riba Awareness</span><span class="pill">✅ Shariah-Conscious</span></div>
-      <p class="sub">Apne maal ko halal tareeke se badhaye.</p>
-      <a class="join" href="https://t.me/+xlOPL5yousdhZmZl" target="_blank" rel="noopener noreferrer" data-event="telegram-join">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.3a1.2 1.2 0 0 0-1.25-.2L2.4 10.2a1.2 1.2 0 0 0 .1 2.3l4.7 1.5 1.8 5.5a1.2 1.2 0 0 0 2.1.4l2.7-3.3 4.8 3.5a1.2 1.2 0 0 0 1.9-.7l2.4-14.8a1.2 1.2 0 0 0-.2-1.3ZM9 13.6l8.9-6.1-7.2 7.5-.3 2.6L9 13.6Z"/></svg>
-        Telegram Join Karein
-      </a>
-    </header>
-
-    <section>
-      <div class="wrap">
-        <p class="arabic">الحمد لله دائماً وأبداً</p>
-        <h2>Halal Hub se judiye</h2>
-        <p class="section-sub">Riba se door, saaf niyyat ke saath.</p>
-        <a class="join" href="https://t.me/+xlOPL5yousdhZmZl" target="_blank" rel="noopener noreferrer" data-event="telegram-join">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.3a1.2 1.2 0 0 0-1.25-.2L2.4 10.2a1.2 1.2 0 0 0 .1 2.3l4.7 1.5 1.8 5.5a1.2 1.2 0 0 0 2.1.4l2.7-3.3 4.8 3.5a1.2 1.2 0 0 0 1.9-.7l2.4-14.8a1.2 1.2 0 0 0-.2-1.3ZM9 13.6l8.9-6.1-7.2 7.5-.3 2.6L9 13.6Z"/></svg>
-          Telegram Join Karein
-        </a>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <p class="arabic">رَحْمَةٌ وَعِلْمٌ</p>
-        <h2>Learning with clarity</h2>
-        <p class="section-sub">Free educational content for people who want to understand markets and trading risks.</p>
-        <div class="cards">
-          <article class="card"><div class="stars">✦</div><h3>Market Education</h3><p>Learn basic market concepts, charts and terminology step by step.</p></article>
-          <article class="card"><div class="stars">✦</div><h3>Risk Awareness</h3><p>Understand volatility, risk management and why losses are possible.</p></article>
-          <article class="card"><div class="stars">✦</div><h3>Shariah-conscious Learning</h3><p>Explore questions around riba and Shariah considerations; seek qualified guidance for personal rulings.</p></article>
-        </div>
-        <p class="note">Educational content only. No guaranteed returns, profit promises or personalized investment recommendations.</p>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <p class="thanks">جزاك الله خيراً</p>
-      <p class="risk">Trading mein risk hota hai. Koi munafa guaranteed nahi hai.</p>
-      <a href="privacy.html">Privacy Policy</a>
-      <p class="copyright">© Halal Hub</p>
-    </div>
-  </footer>
-  <!-- Meta Pixel code will be added after you share your Pixel ID.
-       Do not label a Telegram button click as a completed Subscribe.
-       We can track it as an outbound Telegram click after Pixel setup. -->
-</body>
-</html>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#003b2a">
+<title>Halal Hub | Hafiz Shoaib Trader</title>
+<style>
+:root{--green:#003b2a;--deep:#002f22;--gold:#d8b443;--cream:#f5f0dc;--muted:#a8c0b4;--blue:#229ed9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--cream);font-family:Georgia,"Times New Roman",serif;text-align:center;background:radial-gradient(circle at 15% 20%,rgba(216,180,67,.08) 0 1px,transparent 2px) 0 0/27px 27px,radial-gradient(ellipse at 50% 25%,#064a35 0,var(--green) 48%,var(--deep) 100%)}
+.wrap{width:min(100% - 36px,720px);margin:auto}.hero{padding:58px 0 95px}
+.bismillah{color:var(--gold);font-size:clamp(25px,5vw,36px);margin:0 0 25px;direction:rtl}
+.rule{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 38px}
+.alham{font-size:clamp(29px,6vw,44px);color:var(--gold);margin:0 0 48px}
+.portrait-ring{width:202px;height:202px;padding:9px;border:5px solid var(--gold);border-radius:50%;margin:0 auto 25px;box-shadow:0 0 0 5px rgba(216,180,67,.2),0 0 35px rgba(216,180,67,.14)}
+.portrait-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #f1d16a}
+h1{font-size:clamp(43px,9vw,60px);font-weight:400;margin:0 0 12px}
+.name{font:600 20px Arial,sans-serif;color:var(--gold);margin:0 0 48px}
+.promise{font-size:clamp(27px,6vw,39px);line-height:1.5;margin:0 auto 25px;max-width:610px}
+.pills{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 27px}
+.pill{font:600 16px Arial,sans-serif;border:1px solid rgba(216,180,67,.28);border-radius:28px;padding:12px 18px;color:var(--cream)}
+.sub,.section-sub{font:17px/1.7 Arial,sans-serif;color:var(--muted);margin:0 auto 40px}
+.join{display:flex;align-items:center;justify-content:center;gap:13px;background:var(--blue);color:white;text-decoration:none;border-radius:60px;padding:23px 18px;font:700 22px Arial,sans-serif;box-shadow:0 10px 28px rgba(34,158,217,.22);border:1px solid rgba(255,255,255,.3)}
+.join svg{width:30px;height:30px;fill:currentColor}
+section{padding:58px 0;border-top:1px solid rgba(216,180,67,.12)}
+h2{font-size:clamp(34px,7vw,47px);font-weight:400;margin:0 0 12px}
+.reviews{display:grid;grid-template-columns:1fr;gap:20px;text-align:left}
+.review{padding:35px 34px;border:1px solid rgba(216,180,67,.2);border-radius:18px;background:rgba(0,45,32,.55)}
+.stars{color:var(--gold);font:29px Arial,sans-serif;letter-spacing:2px;margin:0 0 38px}
+.quote{font-size:clamp(24px,4.8vw,32px);line-height:1.8;margin:0 0 38px}
+.reviewer{border-top:1px solid rgba(216,180,67,.12);padding-top:28px;color:var(--gold);font:600 19px Arial,sans-serif;margin:0}
+.cta{padding:85px 0 95px}.arabic{color:var(--gold);font-size:29px;margin:0 0 22px;direction:rtl}
+.cta .arabic{margin-bottom:28px}.cta h2{margin-bottom:16px}.cta .section-sub{margin-bottom:40px}
+footer{padding:45px 0 35px;border-top:1px solid rgba(216,180,67,.12)}
+.thanks{font-size:29px;color:var(--gold);margin:0 0 22px;direction:rtl}
+.risk{font:15px/1.7 Arial,sans-serif;color:var(--muted);margin:0 auto 42px}
+footer a{color:var(--gold);font:17px Arial,sans-serif;text-decoration:none}
+.copyright{font:14px Arial,sans-serif;color:#91aa9e;margin:32px 0 0}
+</style></head>
+<body><main>
+<header class="hero wrap">
+<p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><div class="rule"></div>
+<p class="alham">ALHAMDULILLAH 💚</p>
+<div class="portrait-ring"><img src="profile.jpg" alt="Hafiz Shoaib"></div>
+<h1>Halal Hub</h1><p class="name">Hafiz Shoaib Trader</p>
+<p class="promise">💰 Haram Se Paak, Shariah-<br>Compliant Growth 📈</p>
+<div class="pills"><span class="pill">🚫 Riba Free</span><span class="pill">✅ 100% Halal</span></div>
+<p class="sub">Apne maal ko halal tareeke se badhaye.</p>
+<a class="join" href="https://t.me/+xlOPL5yousdhZmZl" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.3a1.2 1.2 0 0 0-1.25-.2L2.4 10.2a1.2 1.2 0 0 0 .1 2.3l4.7 1.5 1.8 5.5a1.2 1.2 0 0 0 2.1.4l2.7-3.3 4.8 3.5a1.2 1.2 0 0 0 1.9-.7l2.4-14.8a1.2 1.2 0 0 0-.2-1.3ZM9 13.6l8.9-6.1-7.2 7.5-.3 2.6L9 13.6Z"/></svg>Telegram Join Karein</a>
+</header>
+<section><div class="wrap"><h2>Logon Ki Raaye</h2><div class="rule"></div><div class="reviews">
+<article class="review"><p class="stars">★★★★★</p><p class="quote">“MashaAllah, halal tareeke se trading samajh aayi. Bahut sukoon hai.”</p><p class="reviewer">— Imran Shaikh</p></article>
+<article class="review"><p class="stars">★★★★★</p><p class="quote">“Riba se door rehkar seekhna chahti thi, yahan sahi guidance mili.”</p><p class="reviewer">— Ayesha Khan</p></article>
+<article class="review"><p class="stars">★★★★★</p><p class="quote">“Hafiz bhai ki baatein saaf aur imaandaar hoti hain. JazakAllah!”</p><p class="reviewer">— Abdul Rehman</p></article>
+</div></div></section>
+<section class="cta"><div class="wrap"><p class="arabic">الحمد لله دائماً وأبداً</p><h2>Halal Hub se judiye</h2>
+<p class="section-sub">Riba se door, saaf niyyat ke saath.</p>
+<a class="join" href="https://t.me/+xlOPL5yousdhZmZl" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.3a1.2 1.2 0 0 0-1.25-.2L2.4 10.2a1.2 1.2 0 0 0 .1 2.3l4.7 1.5 1.8 5.5a1.2 1.2 0 0 0 2.1.4l2.7-3.3 4.8 3.5a1.2 1.2 0 0 0 1.9-.7l2.4-14.8a1.2 1.2 0 0 0-.2-1.3ZM9 13.6l8.9-6.1-7.2 7.5-.3 2.6L9 13.6Z"/></svg>Telegram Join Karein</a>
+</div></section></main>
+<footer><div class="wrap"><p class="thanks">جزاك الله خيراً</p><p class="risk">Trading mein risk hota hai. Koi munafa guaranteed nahi hai.</p><a href="privacy.html">Privacy Policy</a><p class="copyright">© Halal Hub</p></div></footer>
+</body></html>
